@@ -10,7 +10,7 @@
   "devDependencies": {
     "@playwright/test": "^1.31.1",
     "allure-commandline": "^2.21.0",
-    "allure-playwright": "^2.1.0"
+    "allure-playwright": "^2.15.1"
   },
   "dependencies": {
     "dotenv": "^16.0.3",
